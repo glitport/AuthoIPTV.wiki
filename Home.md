@@ -8,10 +8,10 @@ Whether you're a viewer, IPTV provider, or contributor, this wiki will guide you
 
 ## 🚀 Getting Started
 
-- [[Installation Guide|Getting‐Started#%EF%B8%8F-installation]]
-- [[Minimum System Requirements|Getting‐Started#%EF%B8%8F-system-requirements]]
-- [[How to Add Your First Playlist|Getting‐Started#-adding-your-first-playlist]]
-- [[Using Single Stream Playback|Getting‐Started#%EF%B8%8F-play-a-single-stream]]
+- [[Installation Guide|Getting-Started#%EF%B8%8F-installation]]
+- [[Minimum System Requirements|Getting-Started#%EF%B8%8F-system-requirements]]
+- [[How to Add Your First Playlist|Getting-Started#-adding-your-first-playlist]]
+- [[Using Single Stream Playback|Getting-Started#%EF%B8%8F-play-a-single-stream]]
 <!--- - [[Using EPG (Electronic Program Guide)|]] -->
 
 ---
