@@ -1,5 +1,3 @@
----
-
 <p align="center">
   <a href="../">🏠 Home</a> &nbsp;|&nbsp;
   <a href="https://github.com/glitport/AuthoIPTV/issues/new">🛠 Create an Issue</a> &nbsp;|&nbsp;
