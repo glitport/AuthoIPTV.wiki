@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="../">🏠 Home</a> &nbsp;|&nbsp;
+  <a href="https://github.com/glitport/AuthoIPTV/wiki">🏠 Home</a> &nbsp;|&nbsp;
   <a href="https://github.com/glitport/AuthoIPTV/issues/new">🛠 Create an Issue</a> &nbsp;|&nbsp;
   <a href="https://t.me/AuthoIPTV">📣 Join Telegram Discussion</a> &nbsp;|&nbsp;
   <a href="https://ko-fi.com/glitport">💖 Support Us</a>
