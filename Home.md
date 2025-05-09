@@ -6,7 +6,7 @@ Whether you're a viewer, IPTV provider, or contributor, this wiki will guide you
 
 ---
 
-## 🚀 Getting Started
+## 🚀 [[Getting Started]]
 
 - [[Installation Guide|Getting-Started#%EF%B8%8F-installation]]
 - [[Minimum System Requirements|Getting-Started#%EF%B8%8F-system-requirements]]
@@ -16,18 +16,22 @@ Whether you're a viewer, IPTV provider, or contributor, this wiki will guide you
 
 ---
 
-## 🧰 IPTV Provider Guide
+## 🧰 [[IPTV Provider Guide]]
 
 This section is for IPTV service providers who want to ensure compatibility and optimal experience with AuthoIPTV.
-<!---
-- [Supported Formats and Codecs](Supported-Formats)
-- [Adding Authorization Headers](Authorization-Headers)
-- [Custom User-Agent Usage](Custom-User-Agent)
-- [DASH / DRM (ClearKey) Support](DRM-Support)
-- [Troubleshooting Stream Issues](Troubleshooting)
--->
-- [[IPTV Provider Guide: Creating Playlists & Streams]]
 
+- [[Creating Playlists|IPTV Provider Guide#playlist-format]]
+- [[Creating Stream Links|IPTV Provider Guide#stream-links]]
+- [[Advanced Stream Links|IPTV Provider Guide#playing-a-single-stream]]
+- [[Codec Support|IPTV Provider Guide#codec-support]]
+- [[VOD (Video On Demand) Content Support|IPTV Provider Guide#vod-video-on-demand-content-support]]
+<!---
+- [[Supported Formats and Codecs|IPTV Provider Guide#Supported-Formats]]
+- [[Adding Authorization Headers|IPTV Provider Guide#Authorization-Headers]]
+- [[Custom User-Agent Usage|IPTV Provider Guide#Custom-User-Agent]]
+- [[DASH / DRM (ClearKey) Support|IPTV Provider Guide#DRM-Support]]
+- [[Troubleshooting Stream Issues|IPTV Provider Guide#Troubleshooting]]
+-->
 ---
 <!---
 ## 🔧 Advanced Features
