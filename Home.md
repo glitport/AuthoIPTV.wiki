@@ -4,6 +4,8 @@ Welcome to the official documentation and knowledge base for **AuthoIPTV** — a
 
 Whether you're a viewer, IPTV provider, or contributor, this wiki will guide you through the key features, usage tips, configuration options, and best practices for getting the most out of AuthoIPTV.
 
+⚠️Note: AuthoIPTV is a **player only**. It does **not provide any content**. You must add your own playlist/content to watch videos or channels.
+
 ---
 
 ## 🚀 [[Getting Started]]
