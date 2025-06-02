@@ -10,8 +10,8 @@ Get the latest version of **AuthoIPTV** for your platform below. Choose the corr
 
 | Architecture | Version | exe | zip |
 | --- | --- | --- | --- |
-| x64 | [🔗](https://github.com/glitport/AuthoIPTV/releases/tag/v0.6.3-beta) 0.6.3-beta | [📥 EXE](https://github.com/glitport/AuthoIPTV/releases/download/v0.6.3-beta/AuthoIPTV-Setup-0.6.3-beta-win-x64.exe) | - |
-| x86 | [🔗](https://github.com/glitport/AuthoIPTV/releases/tag/v0.6.3-beta) 0.6.3-beta | [📥 EXE](https://github.com/glitport/AuthoIPTV/releases/download/v0.6.3-beta/AuthoIPTV-Setup-0.6.3-beta-win-ia32.exe) | - |
+| x64 | [🔗](https://github.com/glitport/AuthoIPTV/releases/tag/v0.6.4-beta) 0.6.4-beta | [📥 EXE](https://github.com/glitport/AuthoIPTV/releases/download/v0.6.4-beta/AuthoIPTV-Setup-0.6.4-beta-win-x64.exe) | - |
+| x86 | [🔗](https://github.com/glitport/AuthoIPTV/releases/tag/v0.6.4-beta) 0.6.4-beta | [📥 EXE](https://github.com/glitport/AuthoIPTV/releases/download/v0.6.4-beta/AuthoIPTV-Setup-0.6.4-beta-win-ia32.exe) | - |
 
 ---
 
