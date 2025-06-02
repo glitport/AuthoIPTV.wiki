@@ -19,8 +19,8 @@ Get the latest version of **AuthoIPTV** for your platform below. Choose the corr
 
 | Architecture | Version | dmg | zip |
 | --- | --- | --- | --- |
-| Apple Silicon (arm64) | [🔗](https://github.com/glitport/AuthoIPTV/releases/tag/v0.6.2-beta) 0.6.2-beta | [📥 DMG](https://github.com/glitport/AuthoIPTV/releases/download/v0.6.2-beta/AuthoIPTV-0.6.2-beta-mac-arm64.dmg) | [📥 ZIP](https://github.com/glitport/AuthoIPTV/releases/download/v0.6.2-beta/AuthoIPTV-0.6.2-beta-mac-arm64.zip) |
-| Intel (x64) | [🔗](https://github.com/glitport/AuthoIPTV/releases/tag/v0.6.2-beta) 0.6.2-beta | [📥 DMG](https://github.com/glitport/AuthoIPTV/releases/download/v0.6.2-beta/AuthoIPTV-0.6.2-beta-mac-x64.dmg) | [📥 ZIP](https://github.com/glitport/AuthoIPTV/releases/download/v0.6.2-beta/AuthoIPTV-0.6.2-beta-mac-x64.zip) |
+| Apple Silicon (arm64) | [🔗](https://github.com/glitport/AuthoIPTV/releases/tag/v0.6.4-beta) 0.6.4-beta | [📥 DMG](https://github.com/glitport/AuthoIPTV/releases/download/v0.6.4-beta/AuthoIPTV-0.6.4-beta-mac-arm64.dmg) | [📥 ZIP](https://github.com/glitport/AuthoIPTV/releases/download/v0.6.4-beta/AuthoIPTV-0.6.4-beta-mac-arm64.zip) |
+| Intel (x64) | [🔗](https://github.com/glitport/AuthoIPTV/releases/tag/v0.6.4-beta) 0.6.4-beta | [📥 DMG](https://github.com/glitport/AuthoIPTV/releases/download/v0.6.4-beta/AuthoIPTV-0.6.4-beta-mac-x64.dmg) | [📥 ZIP](https://github.com/glitport/AuthoIPTV/releases/download/v0.6.4-beta/AuthoIPTV-0.6.4-beta-mac-x64.zip) |
 
 ---
 
@@ -28,9 +28,9 @@ Get the latest version of **AuthoIPTV** for your platform below. Choose the corr
 
 | Architecture | Version | deb | appimage |
 | --- | --- | --- | --- |
-| amd64 | [🔗](https://github.com/glitport/AuthoIPTV/releases/tag/v0.6.3-beta) 0.6.3-beta | [📥 DEB](https://github.com/glitport/AuthoIPTV/releases/download/v0.6.3-beta/AuthoIPTV-0.6.3-beta-linux-amd64.deb) | [📥 APPIMAGE](https://github.com/glitport/AuthoIPTV/releases/download/v0.6.3-beta/AuthoIPTV-0.6.3-beta-linux-x86_64.AppImage) |
-| arm64 | [🔗](https://github.com/glitport/AuthoIPTV/releases/tag/v0.6.3-beta) 0.6.3-beta | [📥 DEB](https://github.com/glitport/AuthoIPTV/releases/download/v0.6.3-beta/AuthoIPTV-0.6.3-beta-linux-arm64.deb) | [📥 APPIMAGE](https://github.com/glitport/AuthoIPTV/releases/download/v0.6.3-beta/AuthoIPTV-0.6.3-beta-linux-arm64.AppImage) |
-| armv7l | [🔗](https://github.com/glitport/AuthoIPTV/releases/tag/v0.6.3-beta) 0.6.3-beta | [📥 DEB](https://github.com/glitport/AuthoIPTV/releases/download/v0.6.3-beta/AuthoIPTV-0.6.3-beta-linux-armv7l.deb) | [📥 APPIMAGE](https://github.com/glitport/AuthoIPTV/releases/download/v0.6.3-beta/AuthoIPTV-0.6.3-beta-linux-armv7l.AppImage) |
+| amd64 | [🔗](https://github.com/glitport/AuthoIPTV/releases/tag/v0.6.4-beta) 0.6.4-beta | [📥 DEB](https://github.com/glitport/AuthoIPTV/releases/download/v0.6.4-beta/AuthoIPTV-0.6.4-beta-linux-amd64.deb) | [📥 APPIMAGE](https://github.com/glitport/AuthoIPTV/releases/download/v0.6.4-beta/AuthoIPTV-0.6.4-beta-linux-x86_64.AppImage) |
+| arm64 | [🔗](https://github.com/glitport/AuthoIPTV/releases/tag/v0.6.4-beta) 0.6.4-beta | [📥 DEB](https://github.com/glitport/AuthoIPTV/releases/download/v0.6.4-beta/AuthoIPTV-0.6.4-beta-linux-arm64.deb) | [📥 APPIMAGE](https://github.com/glitport/AuthoIPTV/releases/download/v0.6.4-beta/AuthoIPTV-0.6.4-beta-linux-arm64.AppImage) |
+| armv7l | [🔗](https://github.com/glitport/AuthoIPTV/releases/tag/v0.6.4-beta) 0.6.4-beta | [📥 DEB](https://github.com/glitport/AuthoIPTV/releases/download/v0.6.4-beta/AuthoIPTV-0.6.4-beta-linux-armv7l.deb) | [📥 APPIMAGE](https://github.com/glitport/AuthoIPTV/releases/download/v0.6.4-beta/AuthoIPTV-0.6.4-beta-linux-armv7l.AppImage) |
 
 ---
 
