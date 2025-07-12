@@ -6,12 +6,21 @@ Get the latest version of **AuthoIPTV** for your platform below. Choose the corr
 
 ---
 
-## 💻 Windows
+## 💻 Windows 10 or Newer
 
 | Architecture | Version | exe | zip |
 | --- | --- | --- | --- |
 | x64 | [🔗](https://github.com/glitport/AuthoIPTV/releases/tag/v0.6.4-beta) 0.6.4-beta | [📥 EXE](https://github.com/glitport/AuthoIPTV/releases/download/v0.6.4-beta/AuthoIPTV-Setup-0.6.4-beta-win-x64.exe) | - |
 | x86 | [🔗](https://github.com/glitport/AuthoIPTV/releases/tag/v0.6.4-beta) 0.6.4-beta | [📥 EXE](https://github.com/glitport/AuthoIPTV/releases/download/v0.6.4-beta/AuthoIPTV-Setup-0.6.4-beta-win-ia32.exe) | - |
+
+---
+
+## 💻 Windows 7 / 8 / 8.1
+
+| Architecture | Version | exe | zip |
+| --- | --- | --- | --- |
+| x64 | [🔗](https://github.com/glitport/AuthoIPTV/releases/tag/v0.6.4-beta) 0.6.4-beta | [📥 EXE](https://github.com/glitport/AuthoIPTV/releases/download/v0.6.4-beta/AuthoIPTV-Setup-0.6.4-beta-win7-x64.exe) | - |
+| x86 | [🔗](https://github.com/glitport/AuthoIPTV/releases/tag/v0.6.4-beta) 0.6.4-beta | [📥 EXE](https://github.com/glitport/AuthoIPTV/releases/download/v0.6.4-beta/AuthoIPTV-Setup-0.6.4-beta-win7-ia32.exe) | - |
 
 ---
 
